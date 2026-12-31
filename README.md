@@ -1,5 +1,7 @@
 # Laravel Booking System API
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_Now-0369a1?style=for-the-badge)](https://raw.githack.com/sameerjeez88-max/laravel-booking-system-api/main/demo/index.html)
+
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![REST_API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
 ![Experience](https://img.shields.io/badge/Experience-22%2B_Years-orange?style=for-the-badge)
 ![Projects](https://img.shields.io/badge/Projects-250%2B-blue?style=for-the-badge)
